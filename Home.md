@@ -16,7 +16,7 @@ Welcome to the quick-expense wiki!
 # Users analytics and feedback
 1. Feedbacks - google forms: https://docs.google.com/forms/d/1GH-hiGznxT3r38HSHcTEQzTz3F_86dVxVSFo1pLm6Qc/edit 
 2. Web analytics - posthog.com: https://us.posthog.com/project/366738/web
-3. Donations - BuyMeACoffee.com
+3. Donations - BuyMeACoffee.com: https://buymeacoffee.com/qexpensesux 
 
 # Quality
 1. SonarQube - https://sonarcloud.io/project/overview?id=ikaschenko_quick-expense
